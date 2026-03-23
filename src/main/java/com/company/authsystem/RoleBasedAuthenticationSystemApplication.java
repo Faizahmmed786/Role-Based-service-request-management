@@ -1,0 +1,13 @@
+package com.company.authsystem;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class RoleBasedAuthenticationSystemApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(RoleBasedAuthenticationSystemApplication.class, args);
+	}
+
+}
